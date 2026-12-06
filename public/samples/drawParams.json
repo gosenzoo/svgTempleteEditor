@@ -1,0 +1,952 @@
+{
+  "page": "defaultLineSVG.svg",
+
+  "langId": 0,
+  "runState": 1,
+  "isStopping": false,
+  "isTerminal": false,
+  "isDrawNextStation": true,
+  "isDrawTime": true,
+  "isDrawLineName": true,
+
+  "whole": {
+    "trainType": "急行",
+    "trainTypeEng": "Express",
+    "trainTypeSubText": "八戸から各停",
+    "trainTypeSubTextEng": "Local from Hachinohe",
+    "nowStation": {
+      "name": "金月洞",
+      "kana": "きんげつどう",
+      "eng": "Kingetsudō",
+      "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+      },
+      "doorSide": "left"
+    },
+    "nextStopName": "七戸十和田",
+    "viaText": "東北新幹線直通",
+    "destination": {
+      "name": "新青森",
+      "kana": "しんあおもり",
+      "eng": "Shin-Aomori",
+      "numIcon": {
+        "isDraw": true,
+        "presetKey": "N_tokyu",
+        "symbol": "T",
+        "number": "19",
+        "color": "#009900"
+      }
+    },
+    "carNumber": 3,
+    "direction": 0
+  },
+
+  "defaultLine": {
+    "sections": [
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(0, 255, 0)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(0, 255, 0)", "color2": "rgb(0, 255, 0)", "type": 1, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(0, 0, 255)", "color2": "rgb(0, 0, 255)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 0, 255)"},
+      {"color1": "rgb(255, 0, 255)", "color2": "rgb(255, 0, 255)", "type": 0, "lineName": "新横浜線", "lineNameEng": "Shin-Yokohama Line", "lineNameColor": "rgb(255, 0, 255)"},
+      {"color1": "rgb(255, 0, 0)", "color2": "rgb(255, 0, 0)", "type": 1, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(255, 0, 0)"},
+      {"color1": "rgb(255, 127, 0)", "color2": "rgb(255, 255, 0)", "type": 1, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(255, 127, 0)"}
+    ],
+    "rootSection": {
+      "color": "rgb(200, 200, 200)",
+      "type": 0,
+      "lineName": "田園都市線",
+      "lineNameEng": "Den-en-toshi Line",
+      "lineNameColor": "rgb(0, 255, 0)",
+      "isConnect": true
+    },
+    "arrowSection": {
+      "color": "rgb(255, 0, 255)",
+      "type": 0,
+      "lineName": "東横線",
+      "lineNameEng": "Tōyoko Line",
+      "lineNameColor": "rgb(255, 0, 255)",
+      "isConnect": true
+    },
+    "drawPos": 3,
+    "stationFrameNum": 8,
+    "dispStationList": [
+      {
+        "name": "東京",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":O:大井町線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":O:Ōimachi Line"
+        ],
+        "isGray": true,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "上野",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":O:大井町線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":O:Ōimachi Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "尾久",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "1",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":D:田園都市線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":D:Den-en-toshi Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "赤羽",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":s::k::n:地下鉄線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":s::k::n:Subway Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "浦和",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":O:大井町線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":O:Ōimachi Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "さいたま新都心",
+        "kana": "きんげつどう",
+        "eng": "Kinge",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "1",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":O:大井町線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":O:Ōimachi Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "大宮",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudōooooooooo",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "0",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":O:大井町線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":O:Ōimachi Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      },
+      {
+        "name": "土呂",
+        "kana": "きんげつどう",
+        "eng": "Kingetsudōooooooooo",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconNext": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "08",
+          "color": "#0000CC"
+        },
+        "numIconType": "0",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "transfersText": [
+          ":M:京浜東北線",
+          ":O:大井町線"
+        ],
+        "transfersTextEng": [
+          ":M:Keihin-Tohoku Line",
+          ":O:Ōimachi Line"
+        ],
+        "isGray": false,
+        "transferText": "",
+        "transferTextEng": ""
+      }
+    ]
+  },
+
+  "overLine": {
+    "stationFrameNum": 21,
+    "drawPos": 40,
+    "rootSection": {
+      "color": "rgb(200, 200, 200)",
+      "type": 0,
+      "lineName": "田園都市線",
+      "lineNameEng": "Den-en-toshi Line",
+      "lineNameColor": "rgb(0, 255, 0)",
+      "isConnect": true
+    },
+    "arrowSection": {
+      "color": "rgb(255, 0, 0)",
+      "type": 0,
+      "lineName": "田園都市線",
+      "lineNameEng": "Den-en-toshi Line",
+      "lineNameColor": "rgb(255, 0, 0)",
+      "isConnect": true
+    },
+    "sections": [
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(200, 200, 200)", "color2": "rgb(200, 200, 200)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(255, 0, 0)", "color2": "rgb(255, 0, 0)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(255, 0, 0)", "color2": "rgb(255, 0, 0)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(255, 0, 0)", "color2": "rgb(255, 0, 0)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"},
+      {"color1": "rgb(255, 0, 0)", "color2": "rgb(255, 0, 0)", "type": 0, "lineName": "", "lineNameEng": "", "lineNameColor": "rgb(0, 255, 0)"}
+    ],
+    "dispStationList": [
+      {
+        "name": "東京",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "品川",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "新横浜",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "小田原",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "isGray": true
+      },
+      {
+        "name": "熱海",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "isGray": true
+      },
+      {
+        "name": "三島",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "isGray": true
+      },
+      {
+        "name": "新富士",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "1",
+        "sectionTime": "20",
+        "isGray": true
+      },
+      {
+        "name": "静岡",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "浜松",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "豊橋",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "三河安城",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "名古屋",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "岐阜羽島",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "米原",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "びわこ栗東",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "京都",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "新大阪",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "黒部宇奈月温泉",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "灘",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "東京",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      },
+      {
+        "name": "東京",
+        "eng": "Kingetsudō",
+        "numIcon": {
+          "isDraw": true,
+          "presetKey": "N_tokyu",
+          "symbol": "G",
+          "number": "12",
+          "color": "#8700f3"
+        },
+        "numIconSub": {
+          "isDraw": false,
+          "presetKey": "N_tokyu",
+          "symbol": "TY",
+          "number": "07",
+          "color": "#990000"
+        },
+        "numIconType": "0",
+        "stationIconType": "0",
+        "sectionTime": "20",
+        "isGray": false
+      }
+    ]
+  },
+
+
+  "platform": {
+    "transfers": [
+      [
+        {
+          "lineIcon": ":M::D:",
+          "name": "東急線",
+          "eng": "Tokyu Line"
+        },
+        {
+          "lineIcon": ":j::k::n::s:",
+          "name": "地下鉄線",
+          "eng": "Tokyu Line"
+        },
+        {
+          "lineIcon": ":K:",
+          "name": "田園都市線",
+          "eng": "Tokyu Line"
+        },
+        {
+          "lineIcon": ":O:",
+          "name": "みなとみらい線",
+          "eng": "Tokyu Line"
+        }
+      ]
+    ],
+    "transferCountLineP": "",
+    "otherLineInd": "",
+    "slotNum": "0",
+    "leftSlotInd": "0",
+    "otherCarNum": "0",
+    "otherLeftSlotInd": "0"
+  },
+
+  "transfers": {
+    "transferList": [
+      [
+        {
+          "lineIcon": ":K:",
+          "name": "田園都市線",
+          "eng": "Den-en-toshi Line",
+          "station": {
+            "name": "渋谷",
+            "eng": "Shibuya",
+            "type": "N_tokyo_subway",
+            "symbol": "K",
+            "number": "01",
+            "color": "#009900"
+          }
+        },
+        {
+          "lineIcon": ":O:",
+          "name": "らい線",
+          "eng": "Minatomirai Line",
+          "station": {
+            "name": "渋谷",
+            "eng": "Shibuya",
+            "type": "N_tokyo_subway",
+            "symbol": "K",
+            "number": "01",
+            "color": "#009900"
+          }
+        }
+      ],
+      [
+        {
+          "lineIcon": ":M::D:",
+          "name": "東急線",
+          "eng": "Tokyu Line",
+          "station": {
+            "name": "渋谷",
+            "eng": "Shibuya",
+            "type": "N_tokyo_subway",
+            "symbol": "K",
+            "number": "01",
+            "color": "#009900"
+          }
+        },
+        {
+          "lineIcon": ":j::k:",
+          "name": "地下鉄線",
+          "eng": "Subway Line",
+          "station": {
+            "name": "渋谷",
+            "eng": "Shibuya",
+            "type": "N_tokyo_subway",
+            "symbol": "K",
+            "number": "01",
+            "color": "#009900"
+          }
+        }
+      ],
+      [
+        {
+          "lineIcon": ":T::T::T::T::T::T::T::T:",
+          "name": "東急線",
+          "eng": "Tokyu Line"
+        }
+      ]
+    ]
+  }
+}

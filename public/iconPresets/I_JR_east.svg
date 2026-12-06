@@ -1,0 +1,8 @@
+<svg viewBox="0 0 225 225" xmlns="http://www.w3.org/2000/svg">
+    <data id="defaultValue" symbol="JY" color="#80c241" />
+    <rect id="lineColor" x="0" y="0" width="225" rx="25" ry="25" height="225" fill="rgb(0, 0, 0)"/>
+    <rect x="25" y="25" width="175" height="175" fill="rgb(255, 255, 255)"/>
+    <rect id="symbolArea" x="30" y="63" width="165" height="98" fill="#e1e1e1" data-style='{"fontFamily": "Overused Grotesk", "fontWeight": "600", "textAnchor": "middle"}' lang='en' />
+    <!-- <rect id="symbolArea" x="30" y="63" width="165" height="98" fill="#e1e1e1" data-font-family="Overused Grotesk" data-font-weight="600" /> -->
+    <!-- <text x="112.5" y="161" font-family="Overused Grotesk" font-size="150" font-weight="500" text-anchor="middle">JK</text> -->
+</svg>

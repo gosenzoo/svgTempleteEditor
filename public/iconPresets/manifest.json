@@ -1,0 +1,28 @@
+{
+  "numIconPresets": [
+    "N_JR_central",
+    "N_JR_east",
+    "N_JR_hokkaido",
+    "N_JR_kyusyu",
+    "N_JR_shikoku",
+    "N_JR_west",
+    "N_round_normal",
+    "N_sapporo",
+    "N_tokyo_subway",
+    "N_tokyu"
+  ],
+  "iconPresets": [
+    "I_JR_central",
+    "I_JR_east",
+    "I_JR_west",
+    "I_mono_color",
+    "I_shinkansen-front1",
+    "I_shinkansen-front2",
+    "I_shinkansen-side",
+    "I_tokyo_subway",
+    "I_tokyu",
+    "I_train_normal1",
+    "I_train_normal2",
+    "I_train_subway1"
+  ]
+}

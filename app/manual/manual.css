@@ -1,0 +1,174 @@
+/* ============================================================
+   マニュアルのページ（app/manual/page.tsx。段階7）。
+   エディタの画面（.shell）とは別に、ページ全体をスクロールして読む。左に目次（固定）、右に本文。
+   ============================================================ */
+.manual-page {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    min-height: 100vh;
+    background: var(--panel);
+}
+
+.manual-toc {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: auto;
+    border-right: 1px solid var(--border);
+    background: var(--bg);
+    padding: 8px 10px 24px;
+    font-size: 13px;
+}
+
+.manual-toc-head {
+    padding: 4px 0 8px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 6px;
+}
+
+.manual-toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.manual-toc li {
+    margin: 2px 0;
+}
+
+.manual-toc .toc-depth-3 {
+    padding-left: 12px;
+    font-size: 12px;
+}
+
+.manual-toc a,
+.manual-back {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.manual-toc a:hover {
+    text-decoration: underline;
+}
+
+.manual-body {
+    padding: 16px 32px 64px;
+    max-width: 1400px;
+    line-height: 1.7;
+}
+
+.manual-body h1 {
+    font-size: 24px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 6px;
+}
+
+.manual-body h2 {
+    font-size: 20px;
+    margin-top: 40px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4px;
+}
+
+.manual-body h3 {
+    font-size: 17px;
+    margin-top: 28px;
+}
+
+.manual-body h4 {
+    font-size: 15px;
+    margin-top: 24px;
+}
+
+/* 見出しの前の「#」（そこへのリンク）。マウスを乗せたときだけ見せる */
+.manual-body .anchor {
+    margin-left: -1em;
+    padding-right: 0.25em;
+    color: var(--muted);
+    text-decoration: none;
+    visibility: hidden;
+}
+
+.manual-body h1:hover .anchor,
+.manual-body h2:hover .anchor,
+.manual-body h3:hover .anchor,
+.manual-body h4:hover .anchor {
+    visibility: visible;
+}
+
+/* 目次のリンクで飛んだ見出しが画面の上に貼り付かないよう少し余白を取る */
+.manual-body :target {
+    scroll-margin-top: 12px;
+    background: #fff8c5;
+}
+
+.manual-body code {
+    font-family: Consolas, "BIZ UDGothic", monospace;
+    font-size: 0.92em;
+    background: #f0f2f4;
+    padding: 0 3px;
+    border-radius: 3px;
+}
+
+.manual-body pre {
+    background: #f6f8fa;
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    overflow-x: auto;
+    line-height: 1.45;
+}
+
+.manual-body pre code {
+    background: none;
+    padding: 0;
+}
+
+/* 表は横に長いので、表の中だけ横にスクロールする */
+.manual-body table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 8px 0 16px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.manual-body th,
+.manual-body td {
+    border: 1px solid var(--border);
+    padding: 4px 8px;
+    vertical-align: top;
+}
+
+.manual-body th {
+    background: #f0f2f4;
+    white-space: nowrap;
+}
+
+.manual-body tr:nth-child(even) td {
+    background: #fafbfc;
+}
+
+.manual-body blockquote {
+    margin: 8px 0;
+    padding: 4px 12px;
+    border-left: 4px solid var(--border);
+    color: var(--muted);
+}
+
+/* 幅の狭い画面では目次を上に置く */
+@media (max-width: 800px) {
+    .manual-page {
+        grid-template-columns: 1fr;
+    }
+    .manual-toc {
+        position: static;
+        height: auto;
+        max-height: 40vh;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+    .manual-body {
+        padding: 12px 16px 48px;
+    }
+}

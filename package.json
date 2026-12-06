@@ -1,0 +1,34 @@
+{
+  "name": "svg-templete-editor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "gen:presets": "node scripts/generatePresetManifest.mjs",
+    "predev": "npm run gen:presets && npm run gen:manual",
+    "dev": "next dev",
+    "prebuild": "npm run gen:presets && npm run gen:manual",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "gen:manual": "node scripts/generateManual.mjs"
+  },
+  "dependencies": {
+    "marked": "^18.3.0",
+    "next": "^15.5.29",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^9",
+    "eslint-config-next": "^15.5.29",
+    "jsdom": "^26",
+    "playwright-core": "^1.56.1",
+    "typescript": "^5",
+    "vitest": "^5"
+  }
+}

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 225 225" xmlns="http://www.w3.org/2000/svg">
+    <data id="defaultValue" symbol="JY" number="01" color="#80c241" />
+    <rect id="outline" x="0" y="0" rx="25" ry="25" width="225" height="225" stroke-width="5" stroke="#ffffff" />
+    <rect id="lineColor" x="0" y="0" rx="25" ry="25" width="225" height="225" fill="#ff0000" />
+    <rect id="back" x="23" y="23" width="179" height="179" fill="#ffffff" />
+    <rect id="symbolArea" x="30" y="34" width="165" height="56" fill="#99999950" data-style='{"fontFamily": "Overused Grotesk", "fontWeight": "600", "textAnchor": "middle", "fill": "rgb(0, 0, 0)"}' lang="en" />
+    <rect id="numberArea" x="30" y="103" width="165" height="76" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "bold", "textAnchor": "middle", "fill": "rgb(0, 0, 0)"}' lang="en" />
+    <!-- <image href="./JREnumIcon.png" x="0" y="0" width="225" height="225" opacity="0.5" /> -->
+</svg>

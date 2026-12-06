@@ -1,0 +1,174 @@
+<svg id="display" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <!-- グラデーション・フィルターをこのファイルで定義する（defs.svg廃止のため） -->
+  <defs>
+    <linearGradient id="tokyuBackGradient" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.00%" stop-color="rgb(74, 75, 86)" />
+      <stop offset="47.31%" stop-color="rgb(37, 37, 41)" />
+      <stop offset="47.92%" stop-color="rgb(6, 6, 8)" />
+      <stop offset="52.06%" stop-color="rgb(7, 7, 7)" />
+      <stop offset="92.70%" stop-color="rgb(75, 74, 81)" />
+      <stop offset="93.05%" stop-color="rgb(166, 167, 172)" />
+      <stop offset="94.63%" stop-color="rgb(21, 21, 21)" />
+      <stop offset="95.16%" stop-color="rgb(255, 255, 255)" />
+      <stop offset="96.73%" stop-color="rgb(255, 255, 255)" />
+      <stop offset="96.99%" stop-color="rgb(255, 0, 0)" />
+      <stop offset="99.68%" stop-color="rgb(255, 0, 0)" />
+      <stop offset="100.00%" stop-color="rgb(255, 30, 30)" />
+    </linearGradient>
+    <linearGradient id="innerGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgb(255, 255, 255)" />
+      <stop offset="51%" stop-color="rgb(220, 220, 220)" />
+      <stop offset="51.11%" stop-color="rgb(158, 158, 158)" />
+      <stop offset="81.11%" stop-color="rgb(201, 201, 201)" />
+      <stop offset="100%" stop-color="rgb(228, 228, 228)" />
+    </linearGradient>
+    <linearGradient id="outerGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgb(255, 255, 255)" />
+      <stop offset="17.78%" stop-color="rgb(228, 228, 228)" />
+      <stop offset="48.89%" stop-color="rgb(182, 182, 182)" />
+      <stop offset="51.11%" stop-color="rgb(158, 158, 158)" />
+      <stop offset="81.11%" stop-color="rgb(201, 201, 201)" />
+      <stop offset="100%" stop-color="rgb(228, 228, 228)" />
+    </linearGradient>
+    <linearGradient id="outlineGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgb(44, 44, 44)" />
+      <stop offset="100%" stop-color="rgb(211, 211, 211)" />
+    </linearGradient>
+    <filter id="outline">
+      <feMorphology in="SourceAlpha" result="DILATED" operator="dilate" radius="2" />
+      <feFlood flood-color="black" result="BLACK"/>
+      <feComposite in="BLACK" in2="DILATED" operator="in" result="OUTLINE"/>
+      <feMerge>
+        <feMergeNode in="OUTLINE"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="black" flood-opacity="0.5"/>
+    </filter>
+    <filter id="dropShadow2" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="-4" stdDeviation="4" flood-color="black" flood-opacity="0.5"/>
+    </filter>
+    <filter id="grayscale">
+      <feColorMatrix type="matrix" values="0.3333 0.3333 0.3333 0 0.2 0.3333 0.3333 0.3333 0 0.2 0.3333 0.3333 0.3333 0 0.2 0 0 0 1 0"></feColorMatrix>
+    </filter>
+  </defs>
+
+  <!-- ヘッダー -->
+  <g lcdParts="group" id="header" visibility="visible">
+    <!-- ヘッダー背景 -->
+    <rect lcdParts="static" id="header-back" x="0" y="0" width="1920" height="350" fill="url(#tokyuBackGradient)" filter="url(#dropShadow)" />
+
+
+
+    <!-- 種別表示 -->
+    <g lcdParts="group" isDraw="!isTerminal">
+      <g lcdParts="group" id="header-trainType">
+        <rect lcdParts="static" x="21" y="22" width="363" height="108" rx="11" ry="11" fill="url(#outlineGradient)" />
+        <rect lcdParts="static" lcd-color="whole.trainTypeBackColor" x="24" y="25" width="357" height="102" rx="11" ry="11" fill="#c6c6c6" />
+        <rect lcdParts="static" x="24" y="25" width="357" height="102" rx="11" ry="11" fill="url(#outerGradient)" style="mix-blend-mode: multiply;" />
+      </g>
+      <rect lcdParts="textBox" lcdText="#{whole.trainType}" lcd-animType="fade" visible="(langId == 0) or (langId == 1)" id="trainTypeText" x="40" y="38" width="325" height="75" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "bold", "textAnchor": "middle", "fill": "rgb(255, 255, 255)", "letterSpacing": {"2": "30px", "3": "20px"}, "textShadow": "3px 3px 3px rgb(50, 50, 50)"}' />
+      <rect lcdParts="textBox" lcdText="#{whole.trainTypeEng}" lcd-animType="fade" visible="langId == 2" id="trainTypeTextEng" x="40" y="38" width="325" height="75" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "bold", "textAnchor": "middle", "fill": "rgb(255, 255, 255)", "letterSpacing": {"2": "30px", "3": "20px"}, "textShadow": "3px 3px 3px rgb(50, 50, 50)"}' />
+      <rect lcdParts="textBox" lcdText="#{whole.trainTypeZh}" lcd-animType="fade" visible="langId == 3" x="40" y="38" width="325" height="75" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "bold", "textAnchor": "middle", "fill": "rgb(255, 255, 255)", "letterSpacing": {"2": "30px", "3": "20px"}, "textShadow": "3px 3px 3px rgb(50, 50, 50)"}' />
+      <rect lcdParts="textBox" lcdText="#{whole.trainTypeKo}" lcd-animType="fade" visible="langId == 4" x="40" y="38" width="325" height="75" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "bold", "textAnchor": "middle", "fill": "rgb(255, 255, 255)", "letterSpacing": {"2": "30px", "3": "20px"}, "textShadow": "3px 3px 3px rgb(50, 50, 50)"}' />
+      <!-- 種別補足表示 -->
+      <rect lcdParts="textBox" lcdText="#{whole.trainTypeSubText}" lcd-animType="fade" visible="(langId == 0) or (langId == 1)" id="trainTypeSubText" x="23" y="133" width="359" height="43" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "bold", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+      <rect lcdParts="textBox" lcdText="#{whole.trainTypeSubTextEng}" lcd-animType="fade" visible="langId &gt;= 2" id="trainTypeSubTextEng" x="23" y="133" width="359" height="43" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "bold", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+    </g>
+
+
+
+    <!-- 号車表示 -->
+    <g lcdParts="group">
+      <g lcdParts="static">
+        <rect x="1708" y="22" width="108" height="108" rx="11" ry="11" fill="url(#outlineGradient)" />
+        <rect x="1711" y="25" width="102" height="102" rx="11" ry="11" fill="url(#outerGradient)" />
+      </g>
+      <rect lcdParts="textBox" lcdText="#{whole.carNumber}" visible="true" id="carNumText" x="1723" y="39" width="78" height="78" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "sans-serif", "textAnchor": "middle"}' lang="en" />
+      <rect lcdParts="textBox" lcdText="号車" lcd-animType="fade" visible="(langId == 0) or (langId == 1)" id="carText" x="1822" y="80" width="78" height="38" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "BIZ UDGothic", "textAnchor": "middle", "fill": "rgb(255, 255, 255)"}' />
+      <rect lcdParts="textBox" lcdText="号车" lcd-animType="fade" visible="langId == 3" x="1822" y="80" width="78" height="38" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "sans-serif", "textAnchor": "middle", "fill": "rgb(255, 255, 255)"}' />
+      <rect lcdParts="textBox" lcdText="호차" lcd-animType="fade" visible="langId == 4" x="1822" y="80" width="78" height="38" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "sans-serif", "textAnchor": "middle", "fill": "rgb(255, 255, 255)"}' />
+      <rect lcdParts="textBox" lcdText="car No." lcd-animType="fade" visible="langId == 2" id="carTextEng" x="1575" y="35" width="125" height="38" fill="#99999950" data-style='{"fontWeight": "regular", "fontFamily": "sans-serif", "textAnchor": "middle", "fill": "rgb(255, 255, 255)"}' />
+    </g>
+
+
+
+    <!-- 長時間停車中でない -->
+    <g lcdParts="group" isDraw="!isStopping">
+      <!-- 行先方面表示 -->
+      <g lcdParts="group" isDraw="!isTerminal">
+        <g lcdParts="arrange" visible="langId &lt;= 1" lcd-animType="fade" arrange-interval="10" arrange-axis="x">
+          <rect lcdParts="arrangeArea" x="431" y="34" width="1136" height="79" fill="#99999950" />
+          <rect lcdParts="textBox" lcdText="#{whole.viaText}" lcd-fitX="true" x="431" y="51" width="200" height="62" lcd-verAlign="bottom" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "BIZ UDGothic", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+          <rect lcdParts="textBox" lcdText="#{whole.destination.name}" lcd-fitX="true" x="431" y="34" width="200" height="79" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "BIZ UDGothic", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+          <rect lcdParts="textBox" lcdText="ゆき" lcd-fitX="true" x="431" y="34" width="1136" height="79" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "BIZ UDGothic", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+        </g>
+        <g lcdParts="arrange" visible="langId &gt;= 2" arrange-interval="10" lcd-animType="fade" arrange-axis="x">
+          <rect lcdParts="arrangeArea" x="431" y="34" width="1136" height="79" fill="#99999950" />
+          <rect lcdParts="textBox" lcdText="for" lcd-fitX="true" x="431" y="34" width="1136" height="79" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "sans-serif", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+          <rect lcdParts="textBox" lcdText="#{whole.destination.eng}" lcd-fitX="true" x="431" y="34" width="1136" height="79" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "sans-serif", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+        </g>
+      </g>
+      <!-- 駅名 -->
+      <g lcdParts="group">
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.name}" lcd-animType="kuru" visible="langId == 0" id="header-stationNameText" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle", "letterSpacing": {"2": "110px","3": "30px", "4": "20px"}}' />
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.kana}" lcd-animType="kuru" visible="langId == 1" id="header-stationNameTextEng" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle"}' />
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.eng}" lcd-animType="kuru" visible="langId == 2" id="header-stationNameTextEng" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle"}' />
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.zh}" lcd-animType="kuru" visible="langId == 3" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle"}' />
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.ko}" lcd-animType="kuru" visible="langId == 4" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle"}' />
+      </g>
+      <!-- ナンバリング -->
+      <rect lcdParts="numbering" isDraw="(whole.nowStation.numIcon.isDraw) and (whole.headerNumberingType == 0)" lcd-numKey="#{whole.nowStation.numIcon.presetKey}" symbolText="#{whole.nowStation.numIcon.symbol}" numberText="#{whole.nowStation.numIcon.number}" lineColor="#{whole.nowStation.numIcon.color}" outlineWidth="5" x="482" y="152" width="163" height="162" fill="#99999930" />
+      <g lcdParts="group" isDraw="(whole.nowStation.numIcon.isDraw) and (whole.headerNumberingType == 1)">
+        <path lcdParts="static" lcd-color="whole.nowStation.numIcon.color" d="
+          M 482.5 350
+          A 114 114 1 1 1 577.5 350
+          Z
+          " fill="#660000BB" />
+        <circle lcdParts="static" lcd-color="#FFFFFF" r="87" cx="530" cy="246" fill="#00880099" />
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.numIcon.symbol}" x="490" y="172" width="80" height="59" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(0, 0, 0)", "textAnchor": "middle"}' />
+        <rect lcdParts="textBox" lcdText="#{whole.nowStation.numIcon.number}" x="475" y="243" width="110" height="65" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(0, 0, 0)", "textAnchor": "middle"}' />
+      </g>
+      <!-- つぎは、まもなく、ただいま -->
+      <g lcdParts="group">
+        <g lcdParts="group" isDraw="!isTerminal">
+          <rect lcdParts="textBox" lcdText="ただいま" lcd-animType="fade" visible="langId &lt;= 1" isDraw="runState == 0" x="75" y="240" width="305" height="73" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="つぎは" lcd-animType="fade" visible="langId &lt;= 1" isDraw="runState == 1" x="75" y="240" width="305" height="73" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="まもなく" lcd-animType="fade" visible="langId &lt;= 1" isDraw="runState == 2" x="75" y="240" width="305" height="73" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="Next" lcd-animType="fade" visible="langId == 2" isDraw="!(runState == 0)" x="75" y="200" width="305" height="73" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="下一站" lcd-animType="fade" visible="langId == 3" isDraw="!(runState == 0)" x="75" y="200" width="305" height="73" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="다음 역" lcd-animType="fade" visible="langId == 4" isDraw="!(runState == 0)" x="75" y="200" width="305" height="73" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+        </g>
+        <g lcdParts="group" isDraw="isTerminal">
+          <rect lcdParts="textBox" lcdText="終点" lcd-animType="fade" visible="langId &lt;= 1" isDraw="runState == 0" x="45" y="240" width="400" height="73" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end", "letterSpacing": {"2": "25px"}}' />
+          <rect lcdParts="textBox" lcdText="つぎは終点" lcd-animType="fade" visible="langId &lt;= 1" isDraw="runState == 1" x="45" y="240" width="400" height="73" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end", "letterSpacing": {"2": "25px"}}' />
+          <rect lcdParts="textBox" lcdText="まもなく終点" lcd-animType="fade" visible="langId &lt;= 1" isDraw="runState == 2" x="45" y="240" width="400" height="73" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end", "letterSpacing": {"2": "25px"}}' />
+          <rect lcdParts="textBox" lcdText="Next Terminal" lcd-animType="fade" visible="langId == 2" isDraw="!(runState == 0)" x="45" y="200" width="400" height="73" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="下一站 终点站" lcd-animType="fade" visible="langId == 3" isDraw="!(runState == 0)" x="45" y="200" width="400" height="73" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+          <rect lcdParts="textBox" lcdText="다음 역 종점" lcd-animType="fade" visible="langId == 4" isDraw="!(runState == 0)" x="45" y="200" width="400" height="73" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "end"}' />
+        </g>
+      </g>
+    </g>
+
+
+
+    <!-- 長時間停車中 -->
+    <g lcdParts="group" isDraw="isStopping">
+      <!-- 行先方面表示 -->
+      <rect lcdParts="textBox" lcdText="#{whole.viaText}" visible="langId &lt;= 1" lcd-animType="fade" x="431" y="34" width="1136" height="79" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "BIZ UDGothic", "textAnchor": "start", "fill": "rgb(255, 255, 255)"}' />
+      <rect lcdParts="textBox" lcdText="ゆき" visible="langId &lt;= 1" lcd-animType="fade" x="1750" y="224" width="150" height="86" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "BIZ UDGothic", "textAnchor": "end", "fill": "rgb(255, 255, 255)"}' />
+      <rect lcdParts="textBox" lcdText="for"  visible="langId &gt;= 2" lcd-animType="fade" x="75" y="200" width="305" height="73" fill="#99999950" data-style='{"fontWeight": "bold", "fontFamily": "sans-serif", "textAnchor": "end", "fill": "rgb(255, 255, 255)"}' />
+      <!-- 行先名 -->
+      <rect lcdParts="textBox" lcdText="#{whole.destination.name}" lcd-animType="kuru" visible="langId == 0" id="header-stationNameText" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "BIZ UDGothic", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle", "letterSpacing": {"2": "110px","3": "30px", "4": "20px"}}' />
+      <rect lcdParts="textBox" lcdText="#{whole.destination.kana}" lcd-animType="kuru" visible="langId == 1" id="header-stationNameTextEng" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle"}' />
+      <rect lcdParts="textBox" lcdText="#{whole.destination.eng}" lcd-animType="kuru" visible="langId &gt;= 2" id="header-stationNameTextEng" x="690" y="140" width="1040" height="170" fill="#99999950" data-style='{"fontFamily": "sans-serif", "fontWeight": "600", "fill": "rgb(255, 255, 255)", "textAnchor": "middle"}' />
+      <!-- ナンバリング -->
+      <rect lcdParts="numbering" isDraw="whole.destination.numIcon.isDraw" lcd-numKey="#{whole.destination.numIcon.presetKey}" symbolText="#{whole.destination.numIcon.symbol}" numberText="#{whole.destination.numIcon.number}" lineColor="#{whole.destination.numIcon.color}" outlineWidth="5" x="482" y="152" width="163" height="162" fill="#99999940" />
+    </g>
+  </g>
+
+
+
+  <image href="../../../imgs/tokyu-platform.png" x="0" y="0" width="1920" height="1080" opacity="0.2" />
+</svg>
